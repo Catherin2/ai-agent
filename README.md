@@ -1,1 +1,1 @@
-AI agent built with python, langchain, langchaingraph, python-dotenv, langchain-openai. AI contex aware agent, that provides travel-info and calculates addtion and subtraction of numbers
+AI agent built with python, Lang chain, langgraph, openai. AI context aware agent, that provides travel-info, arithmetic calculations as well as ai-support features
